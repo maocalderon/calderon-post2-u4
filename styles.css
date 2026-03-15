@@ -1,0 +1,124 @@
+/* Reset y Estilos Base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.contenedor {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+/* Grupos de Campo */
+.campo-grupo {
+    margin-bottom: 1.2rem;
+    position: relative;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+/* Estados de Validación */
+input.invalido {
+    border-color: #C62828; /* Rojo para error */
+}
+
+input.valido {
+    border-color: #2E7D32; /* Verde para éxito */
+}
+
+input:focus {
+    outline: none;
+    border-color: #1565C0;
+}
+
+/* Mensajes de Error */
+.msg-error {
+    color: #C62828;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    display: none; /* Oculto por defecto */
+}
+
+.msg-error.visible {
+    display: block; /* Se muestra cuando JS añade la clase */
+}
+
+/* Indicador de Fortaleza (Checkpoint 4) */
+#fortaleza {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-top: 0.4rem;
+}
+
+/* Botón de Registro */
+button {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #1565C0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0d47a1;
+}
+
+/* Mensaje de Éxito (Checkpoint 3) */
+#mensaje-exito {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: #E8F5E9;
+    color: #2E7D32;
+    border: 1px solid #2E7D32;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.oculto {
+    display: none;
+}
+
+.visible {
+    display: block;
+}
